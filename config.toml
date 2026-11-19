@@ -20,5 +20,5 @@ henry_links = [
     {url = "/other", name = "Other"}
 ]
 
-henry_github = "https://github.com/si335"
+# henry_github = "https://github.com/si335"
 katex = true
