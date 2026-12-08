@@ -46,10 +46,11 @@ template = "about.html"
 
 Ръководителите на българските отбори по физика от 80-те и 90-те имат издадени няколко сборника, в които могат да се намерят хубави кратки задачи. Намирам ги за полезни при подготовката за подборен кръг, но не съветвам да се четат от край до край. Стилът на съвременните олимпиади се е изменил значително откъм тематика и дължина на задачите, поради което най-подходящите ресурси вече са други. Тиражът на сборниците е много малък; за да са достъпни за всички, съм ги качил в интернет. Благодаря на Георги Стойчев за заемането на сборниците и на Георги Александров за сканирането им.
 
-[Механика (Максимов)](https://mega.nz/file/OdBnlSBK#IUxK76xmaYeqcbU5uZDvVUeNajbMeLJ03ERc6AOtR_c)\
+[Обща физика (Мишонов)](https://mega.nz/file/HcYSmZRI#BsU_c7OGeKqJtfEtQxOu-eCSdqmYsuf7wr5L1XCgqiE)\
+[Механика (Максимов)](https://mega.nz/file/vdIBxQ7D#wzCU31zxTnwFNNjFNol4IB3pOwlga0G8cjkmZKywXU0)\
 [Оптика (Максимов)](https://mega.nz/file/eEgXkI7J#PA2moo2UEk__znEpZKetB8ZDsvsF-bzBo6xvE3Hg5xk)\
 [Атомна физика (Максимов)](https://mega.nz/file/rZAQBKTL#hEPhKeWoBEdPkmrrg3_RmHNlle3FH3gNTwIbjHghriI)\
-[Експеримент (Гожковски, Котлицки)](https://mega.nz/file/iUg1WA4T#0_0PC6GmZYEdYFZ2ocfQdoedmDn0bQ0MLvJRY3PSyGg)
+[Експеримент (Гожковски, Котлицки)](https://mega.nz/file/yEZnlSzI#rllxAxzMheCedfyZqUBwE3viIkfk4F35SEM3D2S2ky4)
 
 # Бележки
 
