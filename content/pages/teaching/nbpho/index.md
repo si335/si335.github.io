@@ -6,7 +6,7 @@ template = "about.html"
 # Introduction
 The [Nordic-Baltic Physics Olympiad](https://nbpho.ee/archive/), managed by Jaan Kalda, features short and clever problems in the Eastern European tradition. It has been running for almost twenty-five years, and by now there are so many problems available that it's difficult for a newcomer to decide where to start from. 
 
-Here I've assembled all the NBPhO problems and sorted them into topics so as to make it easier to self-study. For each problem I've added a short description and a difficulty rating – green stands for easy, blue for moderate, red for difficult, black for very difficult. Ratings are, of course, subjective and relative (in that the "easy" problems are not that easy for beginners, and the hardest will still pale in comparison to the [Physics Cup](https://physicscup.ee/)).
+Here I've assembled all the NBPhO problems and sorted them by topic so as to make it easier to self-study. For each problem I've added a short description and a difficulty rating – green stands for easy, blue for moderate, red for difficult, black for very difficult. Ratings are, of course, subjective and relative (in that the "easy" problems are not that easy for beginners, and the hardest will still pale in comparison to the [Physics Cup](https://physicscup.ee/)).
 
 I have included minor hints in some of the problem descriptions. You might object that these count as spoilers, but my aim is for these problem sets to serve as a teaching resource rather than as mock exams. Whenever there's a physical idea that the original solutions gloss over, I'd rather spend some time explaining it.
 
