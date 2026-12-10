@@ -16,7 +16,9 @@ I maintain problem archives for High School Olympiads:
 *EM:*&nbsp; [Magnetic charges](/teaching/MagneticCharges.pdf)\
 *Optics:*&nbsp; [Russian problems](/teaching/RayOptics.pdf) / [CCD cameras](/teaching/CCD.pdf) 
 
-[Bulgarian IPhO team selection tests](/teaching/tst) 🆕
+[NBPhO problem sets](/teaching/nbpho) 🆕
+
+[Bulgarian IPhO team selection tests](/teaching/tst)
 
 [Physics resources (in Bulgarian)](/teaching/iphobg)\
 [Astronomy resources (in Bulgarian)](/teaching/ioaabg)
