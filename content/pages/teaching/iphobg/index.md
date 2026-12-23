@@ -1,5 +1,5 @@
 +++
-title = "Ресурси за международни олимпиади"
+title = "Ресурси по физика"
 path = "teaching/iphobg"
 template = "about.html"
 +++

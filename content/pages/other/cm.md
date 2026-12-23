@@ -20,7 +20,7 @@ In case you're not familiar with classical music, don't be intimidated and give 
 * Beethoven – Violin Concerto [(Oistrakh)](https://www.youtube.com/watch?v=ZLllWipBTDc)
 * Chopin – Piano Concertos Nos. 1 & 2 [(Zimerman)](https://www.youtube.com/watch?v=5BLU-CaKIt8&list=OLAK5uy_lYoRMn5PjDGe41z1MoD6sfbEOH3VwkePM)
 * R. Schumann – Piano Concerto [(Grimaud)](https://www.youtube.com/watch?v=NCeTl85p-WU)
-* Brahms – Piano Concerto No. 1 [(Freire)](https://www.youtube.com/watch?v=rDhBywJ5zCU) [(Zimerman)](https://www.youtube.com/watch?v=OrmeHjUG-0k&list=OLAK5uy_keyr8G67Fjw6KjVQmjsEzDwG_WAMmKUEM)
+* Brahms – Piano Concerto No. 1 [(Zimerman)](https://www.youtube.com/watch?v=OrmeHjUG-0k&list=OLAK5uy_keyr8G67Fjw6KjVQmjsEzDwG_WAMmKUEM)
 * Brahms – Piano Concerto No. 2 [(Zimerman)](https://www.youtube.com/watch?v=tWoFaPwbzqE)
 * Brahms – Violin Concerto [(Oistrakh)](https://www.youtube.com/watch?v=KkfgFuCUe8w) 
 * Sibelius – Violin Concerto [(Oistrakh)](https://www.youtube.com/watch?v=M-P183jzdfw)
@@ -61,6 +61,7 @@ In case you're not familiar with classical music, don't be intimidated and give 
 * Beethoven – Piano Sonata No. 29, 'Hammerklavier' [(Pollini)](https://www.youtube.com/watch?v=0vH726tBg70)
 * Chopin – Piano Sonata No. 2 [(Pogorelich)](https://www.youtube.com/watch?v=gHZHy2B6MCc) [(Zimerman)](https://www.youtube.com/watch?v=DhB59YCvxuw)
 * Chopin – Piano Sonata No. 3 [(Zimerman)](https://www.youtube.com/watch?v=qbd9-hYXK9M)
+* Chopin – Etudes Op. 25 [(Sokolov)](https://www.youtube.com/watch?v=WrhtceY7PA0)
 * R. Schumann – Piano Sonata No. 1 [(Perahia)](https://www.youtube.com/watch?v=ruV4V5mPwW8)
 * R. Schumann – Piano Sonata No. 2 [(Argerich)](https://www.youtube.com/watch?v=UjlO0ABn3vQ)
 * R. Schumann – Piano Sonata No. 3 [(Glemser)](https://www.youtube.com/watch?v=EClZICLRxrE)
@@ -70,7 +71,11 @@ In case you're not familiar with classical music, don't be intimidated and give 
 
 # Short pieces and movements
 
+* Bennet –  Weep, O Mine Eyes [(Cambridge Singers)](https://www.youtube.com/watch?v=Z5qTpAG1Efo)
+* Purcell –  Hear My Prayer [(Oxford Camerata)](https://www.youtube.com/watch?v=FyieyUw3GXk)
 * Purcell –  When I Am Laid in Earth [(Thoma](https://www.youtube.com/watch?v=uGQq3HcOB0Y)[s)](https://www.youtube.com/watch?v=iCAmeQtcz0Y)
+* Bach – Prelude and Fugue, BWV 548 [(Richter)](https://www.youtube.com/watch?v=2DrNOeCFUBU)
+* Bach – Passacaglia and Fugue, BWV 582 [(Smits)](https://www.youtube.com/watch?v=zzBXZ__LN_M) 
 * Beethoven – Coriolan Overture [(Karajan)](https://www.youtube.com/watch?v=DzINFjNPmqI)
 * Beethoven – String Quartet No. 8, Mov. IV [(Dover Quartet)](https://www.youtube.com/watch?v=RNEb_d0MAug)
 * Beethoven – String Quartet No. 13, Mov. V [(Budapest Quartet)](https://www.youtube.com/watch?v=nS-NkG16QTc)
@@ -87,6 +92,6 @@ In case you're not familiar with classical music, don't be intimidated and give 
 * Brahms – Cello Sonata No. 2, Mov. III [(Mørk/Lagerspetz)](https://youtu.be/sBq93Qt-VOo?feature=shared&t=1010)
 * Brahms – String Quartet No. 2, Mov. I [(Dover Quartet)](https://www.youtube.com/watch?v=pIjjH4VDOiU)
 * Sarasate – Zigeunerweisen [(Gitlis)](https://www.youtube.com/watch?v=V0pFYZOtGbs)
-* Fauré – Cantique de Jean Racine [(Letonja)](https://www.youtube.com/watch?v=yVAY_AgHHp4)
 * Fauré – Pavane [(Handford)](https://www.youtube.com/watch?v=Jw8PurepHxk)
 * Fauré – Sicilienne [(Isserlis/Devoyon)](https://www.youtube.com/watch?v=byDBJ8yDxO8)
+* Fauré – Cantique de Jean Racine [(Letonja)](https://www.youtube.com/watch?v=yVAY_AgHHp4)
